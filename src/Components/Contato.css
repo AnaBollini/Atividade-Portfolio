@@ -1,0 +1,57 @@
+/* Container principal */
+.Contatos {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 45px;
+    background: linear-gradient(145deg, #fff7fb, #ffeef6);
+    color: #3b2f3b;
+    border-radius: 22px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Título */
+.Contatos h3 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 35px;
+    color: #a44a74;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+/* Linha decorativa elegante */
+.Contatos h3::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff9ac2, #caa0ff);
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+/* Parágrafos */
+.Contatos p {
+    font-size: 18px;
+    margin: 10px 0;
+    padding: 12px 22px;
+    background: linear-gradient(120deg, #ffe6f0, #f3e8ff);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    color: #4a3b4a;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+/* Hover mais elegante */
+.Contatos p:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}

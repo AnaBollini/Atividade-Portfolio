@@ -1,0 +1,75 @@
+/* Container principal */
+.Curriculo {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 50px;
+    background: linear-gradient(145deg, #fff7fb, #ffeef6);
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+/* Título */
+.Curriculo h3 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 35px;
+    color: #a44a74;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+/* Linha decorativa elegante */
+.Curriculo h3::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff9ac2, #caa0ff);
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+/* Texto */
+.Curriculo-texto p {
+    font-size: 17px;
+    margin-bottom: 24px;
+    text-align: center;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #4a3b4a;
+}
+
+/* Lista */
+.Curriculo-texto ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+/* Cada habilidade */
+.Curriculo-texto li {
+    background: linear-gradient(120deg, #ffe6f0, #f3e8ff);
+    padding: 15px 24px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: default;
+
+    min-width: 200px;
+    max-width: 250px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    color: #4a3b4a;
+}
+
+/* Hover mais elegante */
+.Curriculo-texto li:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.1);
+}

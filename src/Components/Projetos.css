@@ -1,0 +1,81 @@
+/* Container principal */
+.projetos {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 45px;
+    background: linear-gradient(145deg, #fff7fb, #ffeef6);
+    border-radius: 22px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+/* Título */
+.projetos h3 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 35px;
+    color: #a44a74;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+/* Linha decorativa elegante */
+.projetos h3::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff9ac2, #caa0ff);
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+/* Lista */
+.Lista ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Card do projeto */
+.Lista li {
+    background: linear-gradient(135deg, #ffe6f0, #f3e8ff);
+    width: 400px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Imagem */
+.Lista img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Conteúdo do card */
+.Lista h4 {
+    font-size: 21px;
+    margin: 15px;
+    color: #a44a74;
+}
+
+.Lista p {
+    font-size: 15px;
+    margin: 0 15px 20px 15px;
+    color: #4a3b4a;
+    line-height: 1.6;
+}
+
+/* Hover mais elegante */
+.Lista li:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}

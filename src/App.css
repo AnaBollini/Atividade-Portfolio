@@ -1,0 +1,59 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FONTE GLOBAL */
+body {
+  font-family: 'Poppins', 'Segoe UI', Arial, Helvetica, sans-serif;
+  background: linear-gradient(160deg, #1d1e33, #2b1f38);
+  color: #f5f0f5;
+  line-height: 1.6;
+}
+
+/* CONTAINER PRINCIPAL DO APP */
+#root {
+  min-height: 100vh;
+}
+
+/* LINK PADRÃO */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s ease;
+}
+
+/* IMAGENS */
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+/* TÍTULO PRINCIPAL */
+h1 {
+  text-align: center;
+  font-size: 64px;
+  margin: 50px auto;
+  padding: 45px;
+  max-width: 1200px;
+
+  background: linear-gradient(135deg, #ff9ac2, #caa0ff);
+  color: white;
+
+  border-radius: 28px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  letter-spacing: 2px;
+
+  transition: 0.3s ease;
+}
+
+/* Efeito delicado ao passar o mouse */
+h1:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}

@@ -1,0 +1,55 @@
+/* Container principal */
+.MeuPortifolio {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 45px;
+    color: #f5f0f5;
+    background: linear-gradient(145deg, #2c2f39, #3a2f45);
+    border-radius: 28px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.15);
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+/* Título */
+.MeuPortifolio h3 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 35px;
+    color: #ffb6d9;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+/* Linha decorativa elegante */
+.MeuPortifolio h3::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff9ac2, #caa0ff);
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+/* Cards de projetos (caso você adicione depois) */
+.MeuPortifolio .projeto {
+    background: rgba(255,255,255,0.06);
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 20px;
+    backdrop-filter: blur(5px);
+    transition: 0.3s ease;
+}
+
+/* Hover elegante */
+.MeuPortifolio .projeto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .MeuPortifolio {
+        padding: 30px 20px;
+    }
+}

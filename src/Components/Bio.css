@@ -1,0 +1,89 @@
+/* Container principal */
+.Biografia {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 45px;
+    color: #3b2f3b;
+    background: linear-gradient(145deg, #fff7fb, #ffeef6);
+    border-radius: 22px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    text-align: justify;
+    transition: 0.3s;
+}
+
+/* Título */
+.Biografia h3 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 35px;
+    color: #a44a74;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+/* Linha decorativa elegante */
+.Biografia h3::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff9ac2, #caa0ff);
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+/* Conteúdo */
+.conteudo {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* Imagem */
+.conteudo img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.conteudo img:hover {
+    transform: scale(1.03);
+}
+
+/* Texto */
+.texto {
+    flex: 1;
+}
+
+.texto p {
+    margin-top: 18px;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #4a3b4a;
+    text-align: justify;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .conteudo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .conteudo img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .texto {
+        text-align: justify;
+    }
+}

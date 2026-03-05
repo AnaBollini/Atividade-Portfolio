@@ -1,0 +1,53 @@
+/* Container do menu */
+.MenuSite {
+    width: 100%;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: linear-gradient(90deg, #ff9ac2, #caa0ff);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+/* Lista do menu */
+.MenuSite nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Links */
+.MenuSite nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 17px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Hover elegante */
+.MenuSite nav ul li a:hover {
+    background: rgba(255,255,255,0.25);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+    .MenuSite nav ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .MenuSite nav ul li a {
+        font-size: 18px;
+    }
+}
